@@ -1,0 +1,5 @@
+# Natural Language Processing
+nltk
+
+# Jupyter Notebook
+ipykernel
