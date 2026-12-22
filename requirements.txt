@@ -1,6 +1,10 @@
+# Data Processing
+numpy 
+pandas
+scikit-learn
+
 # Natural Language Processing
 nltk
-numpy
 
 # Jupyter Notebook
 ipykernel
