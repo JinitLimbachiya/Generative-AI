@@ -3,6 +3,10 @@ numpy
 pandas
 scikit-learn
 
+# Text Cleaning
+TextBlob
+emoji
+
 # Natural Language Processing
 nltk
 
